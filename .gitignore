@@ -1,0 +1,26 @@
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Other unnecessary files
+*.log
+*.tmp
+*.bak
+
+# PDF and Word Documents
+*.pdf
+*.docx
+
+# Other Project Folders
+Ai resume Screener/
